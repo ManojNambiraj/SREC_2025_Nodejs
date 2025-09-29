@@ -1,13 +1,14 @@
 const mongoose = require("mongoose")
 
 const schema = mongoose.Schema({
-  name: { type: String, require: true },
-  age: { type: Number, require: true },
-  email: { type: String, require: true },
-  mobile: { type: Number, require: true },
-  password: { type: String, require: true },
+  Username: { type: String, require: true },
+  Age: { type: Number, require: true },
+  Email: { type: String, require: true },
+  Mobile: { type: Number, require: true },
+  Password: { type: String, require: true },
 });
 
 const model = mongoose.model("user", schema);
 
 module.exports = model
+

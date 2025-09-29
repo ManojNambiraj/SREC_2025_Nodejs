@@ -3,14 +3,14 @@ const userModel = require("../model/userModel")
 const controller = {
     async createUser(req, res){
         try{
-            const {name, age, email, mobile, password} = req.body
+            const { Username, Age, Email, Mobile, Password } = req.body;
 
             const createdUser = await userModel.create({
-              name,
-              age,
-              email,
-              mobile,
-              password,
+              Username,
+              Age,
+              Email,
+              Mobile,
+              Password,
             });
 
             res
